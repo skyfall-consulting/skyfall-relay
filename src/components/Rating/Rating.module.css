@@ -1,0 +1,52 @@
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+  font-family: var(--relay-font-family-sans);
+}
+
+.readOnly {
+  pointer-events: none;
+}
+
+.disabled {
+  opacity: var(--relay-opacity-disabled);
+  pointer-events: none;
+}
+
+/* Sizes */
+.sm .star { font-size: 16px; }
+.md .star { font-size: 24px; }
+.lg .star { font-size: 32px; }
+
+/* Star button */
+.star {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: var(--relay-color-border-default);
+  transition: color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+              transform var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.star:hover:not(:disabled) {
+  transform: scale(1.15);
+}
+
+.star:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: 2px;
+  border-radius: var(--relay-radius-sm);
+}
+
+.star.filled {
+  color: var(--relay-color-warning-500, #EAB308);
+}
+
+.star:disabled {
+  cursor: default;
+}

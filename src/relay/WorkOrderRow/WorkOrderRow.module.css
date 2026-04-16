@@ -1,0 +1,162 @@
+.row {
+  display: grid;
+  grid-template-columns: 10px 128px 1fr 160px 140px 150px auto;
+  align-items: center;
+  gap: var(--relay-space-3);
+  padding: var(--relay-space-3) var(--relay-space-4);
+  width: 100%;
+  text-align: left;
+  font-family: var(--relay-font-family-sans);
+  color: var(--relay-color-text-primary);
+  background: var(--relay-color-surface-default);
+  border: var(--relay-border-width-hairline) solid var(--relay-color-border-default);
+  border-radius: var(--relay-radius-md);
+  transition: background var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+              border-color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.interactive {
+  cursor: pointer;
+  font: inherit;
+}
+
+.interactive:hover {
+  background: var(--relay-color-surface-hover);
+}
+
+.interactive:focus-visible {
+  outline: none;
+  border-color: var(--relay-color-border-brand);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+.selected {
+  background: var(--relay-color-surface-selected);
+  border-color: var(--relay-color-border-brand);
+}
+
+.priorityDot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--relay-radius-full);
+  background: var(--relay-color-neutral-300);
+}
+.priority-low    { background: var(--relay-color-neutral-300); }
+.priority-medium { background: var(--relay-color-brand-secondary-500); }
+.priority-high   { background: var(--relay-color-accent-amber-500); }
+.priority-urgent { background: var(--relay-color-status-danger); box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.18); }
+
+.idCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.id {
+  font-family: var(--relay-font-family-mono);
+  font-size: var(--relay-font-size-label-md);
+  font-weight: var(--relay-font-weight-semibold);
+  color: var(--relay-color-text-secondary);
+}
+
+.status {
+  font-size: var(--relay-font-size-caption);
+  font-weight: var(--relay-font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--relay-color-text-muted);
+}
+.status-new         { color: var(--relay-color-info-700); }
+.status-triaged     { color: var(--relay-color-brand-primary-600); }
+.status-scheduled   { color: var(--relay-color-brand-primary-600); }
+.status-dispatched  { color: var(--relay-color-brand-secondary-700); }
+.status-in-progress { color: var(--relay-color-brand-secondary-700); }
+.status-on-hold     { color: var(--relay-color-warning-700); }
+.status-completed   { color: var(--relay-color-success-700); }
+.status-cancelled   { color: var(--relay-color-text-muted); text-decoration: line-through; }
+
+.titleCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--relay-font-size-body-md);
+  font-weight: var(--relay-font-weight-semibold);
+  color: var(--relay-color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.customer {
+  font-size: var(--relay-font-size-body-sm);
+  color: var(--relay-color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.assigneeCol {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-2);
+  min-width: 0;
+}
+
+.avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: var(--relay-radius-full);
+  background: var(--relay-color-brand-primary-100);
+  color: var(--relay-color-brand-primary-700);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: var(--relay-font-weight-bold);
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.assigneeName {
+  font-size: var(--relay-font-size-body-sm);
+  color: var(--relay-color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.unassigned {
+  font-size: var(--relay-font-size-body-sm);
+  font-style: italic;
+  color: var(--relay-color-text-muted);
+}
+
+.scheduleCol {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.when {
+  font-family: var(--relay-font-family-mono);
+  font-size: var(--relay-font-size-label-md);
+  color: var(--relay-color-text-secondary);
+}
+
+.duration {
+  font-size: var(--relay-font-size-caption);
+  color: var(--relay-color-text-muted);
+}
+
+.slaCol {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.actions {
+  justify-self: end;
+}

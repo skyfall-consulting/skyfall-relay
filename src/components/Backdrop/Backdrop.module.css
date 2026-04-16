@@ -1,0 +1,27 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: var(--relay-z-overlay, 1300);
+  animation: relay-backdrop-fade-in var(--relay-motion-duration-slow) var(--relay-motion-easing-standard) both;
+}
+
+/* Variants */
+.default {
+  background-color: var(--relay-color-overlay-scrim, rgba(22, 32, 43, 0.48));
+}
+
+.light {
+  background-color: rgba(22, 32, 43, 0.24);
+}
+
+.opaque {
+  background-color: var(--relay-color-neutral-900);
+}
+
+@keyframes relay-backdrop-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

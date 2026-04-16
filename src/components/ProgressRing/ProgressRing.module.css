@@ -1,0 +1,55 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--relay-space-3);
+}
+
+.ringBox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg {
+  display: block;
+  transform-origin: center;
+}
+
+.track {
+  stroke: var(--relay-progress-track);
+}
+
+.fill {
+  transition: stroke-dashoffset var(--relay-motion-duration-slow) var(--relay-motion-easing-standard);
+}
+
+.fill.default {
+  stroke: var(--relay-progress-fill-default);
+}
+
+.fill.success {
+  stroke: var(--relay-progress-fill-success);
+}
+
+.fill.reward {
+  stroke: var(--relay-progress-fill-reward);
+}
+
+.center {
+  position: absolute;
+  inset: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--relay-font-family-sans);
+  font-weight: var(--relay-font-weight-semibold);
+  color: var(--relay-color-text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-sm);
+  color: var(--relay-color-text-secondary);
+}

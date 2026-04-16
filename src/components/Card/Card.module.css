@@ -1,0 +1,7 @@
+/* Card — thin layer over Paper.
+   Surface, border, radius, elevation, and padding delegated to Paper.
+   Only Card-specific enhancements here. */
+
+.raised {
+  border-bottom: var(--relay-border-width-medium) var(--relay-border-style-default) var(--relay-color-border-subtle);
+}

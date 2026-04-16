@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--relay-space-12) var(--relay-space-6);
+  text-align: center;
+}
+
+.icon {
+  margin-bottom: var(--relay-space-4);
+  color: var(--relay-color-error-400);
+}
+
+.title {
+  margin: 0;
+}
+
+.description {
+  margin-top: var(--relay-space-2);
+  max-width: 400px;
+}
+
+.action {
+  margin-top: var(--relay-space-6);
+}
+
+.errorCode {
+  margin-top: var(--relay-space-3);
+  font-variant-numeric: tabular-nums;
+}

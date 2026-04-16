@@ -1,0 +1,90 @@
+.banner {
+  width: 100%;
+  font-family: var(--relay-font-family-sans);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-3);
+  padding: var(--relay-space-3) var(--relay-space-5);
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.icon {
+  flex-shrink: 0;
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--relay-font-size-body-sm);
+  line-height: var(--relay-line-height-body-sm);
+}
+
+.action {
+  flex-shrink: 0;
+}
+
+.dismiss {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: var(--relay-radius-sm);
+  background: transparent;
+  cursor: pointer;
+  opacity: 0.7;
+  transition:
+    opacity var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+    background-color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.dismiss:hover {
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.dismiss:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+/* Status variants */
+.info {
+  background-color: var(--relay-color-info-50);
+  border-bottom: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-info-200);
+  color: var(--relay-color-info-700);
+}
+
+.info .dismiss { color: var(--relay-color-info-600); }
+
+.success {
+  background-color: var(--relay-color-success-50);
+  border-bottom: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-success-200);
+  color: var(--relay-color-success-700);
+}
+
+.success .dismiss { color: var(--relay-color-success-600); }
+
+.warning {
+  background-color: var(--relay-color-warning-50);
+  border-bottom: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-warning-200);
+  color: var(--relay-color-warning-700);
+}
+
+.warning .dismiss { color: var(--relay-color-warning-600); }
+
+.error {
+  background-color: var(--relay-color-error-50);
+  border-bottom: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-error-200);
+  color: var(--relay-color-error-700);
+}
+
+.error .dismiss { color: var(--relay-color-error-600); }

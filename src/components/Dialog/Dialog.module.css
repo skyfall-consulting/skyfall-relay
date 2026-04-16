@@ -1,0 +1,134 @@
+.dialog {
+  border: none;
+  border-radius: var(--relay-radius-xl);
+  padding: 0;
+  box-shadow: var(--relay-shadow-xl);
+  background-color: var(--relay-color-surface-overlay);
+  width: 420px;
+  max-width: 90vw;
+}
+
+.dialog::backdrop {
+  background-color: var(--relay-color-overlay-scrim);
+  animation: relay-backdrop-in var(--relay-motion-duration-slow) var(--relay-motion-easing-standard);
+}
+
+.dialog[open] {
+  animation: relay-dialog-in var(--relay-motion-duration-slow) var(--relay-motion-easing-standard);
+}
+
+.content {
+  padding: var(--relay-space-6);
+  font-family: var(--relay-font-family-sans);
+}
+
+.dangerIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--relay-radius-full);
+  background-color: var(--relay-color-error-50);
+  color: var(--relay-color-error-500);
+  margin-bottom: var(--relay-space-4);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--relay-font-size-heading-md);
+  font-weight: var(--relay-font-weight-semibold);
+  line-height: var(--relay-line-height-heading-md);
+  color: var(--relay-color-text-primary);
+}
+
+.message {
+  margin-top: var(--relay-space-2);
+  font-size: var(--relay-font-size-body-md);
+  line-height: var(--relay-line-height-body-md);
+  color: var(--relay-color-text-secondary);
+}
+
+.message p {
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--relay-space-3);
+  margin-top: var(--relay-space-6);
+}
+
+.cancelButton,
+.confirmButton {
+  padding: var(--relay-space-2) var(--relay-space-5);
+  border-radius: var(--relay-radius-md);
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-sm);
+  font-weight: var(--relay-font-weight-medium);
+  line-height: var(--relay-line-height-body-md);
+  cursor: pointer;
+  transition:
+    background-color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+    box-shadow var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.cancelButton {
+  background-color: var(--relay-color-surface-default);
+  border: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+  color: var(--relay-color-text-primary);
+}
+
+.cancelButton:hover {
+  background-color: var(--relay-color-surface-hover);
+}
+
+.cancelButton:focus-visible,
+.confirmButton:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+.cancelButton:disabled,
+.confirmButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.confirmButton.default {
+  background-color: var(--relay-color-info-600);
+  border: none;
+  color: #fff;
+}
+
+.confirmButton.default:hover:not(:disabled) {
+  background-color: var(--relay-color-info-700);
+}
+
+.confirmButton.danger {
+  background-color: var(--relay-color-error-600);
+  border: none;
+  color: #fff;
+}
+
+.confirmButton.danger:hover:not(:disabled) {
+  background-color: var(--relay-color-error-700);
+}
+
+@keyframes relay-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes relay-backdrop-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

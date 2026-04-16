@@ -1,0 +1,41 @@
+.appBar {
+  width: 100%;
+  height: 56px;
+  background-color: var(--relay-color-surface-default);
+  border-bottom: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+  box-shadow: var(--relay-shadow-sm);
+  font-family: var(--relay-font-family-sans);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 var(--relay-space-5);
+  gap: var(--relay-space-6);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: var(--relay-font-size-heading-sm);
+  font-weight: var(--relay-font-weight-bold);
+  color: var(--relay-color-text-primary);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+  flex: 1;
+  min-width: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-3);
+  flex-shrink: 0;
+  margin-left: auto;
+}

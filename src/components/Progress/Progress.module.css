@@ -1,0 +1,63 @@
+.container {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--relay-space-2);
+}
+
+.label {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-label-md);
+  font-weight: var(--relay-font-weight-medium);
+  color: var(--relay-color-text-primary);
+}
+
+.value {
+  font-family: var(--relay-font-family-mono);
+  font-size: var(--relay-font-size-body-sm);
+  color: var(--relay-color-text-secondary);
+}
+
+.track {
+  width: 100%;
+  background-color: var(--relay-color-neutral-100);
+  border-radius: var(--relay-radius-full);
+  overflow: hidden;
+}
+
+/* Sizes */
+.sm {
+  height: 4px;
+}
+
+.md {
+  height: 8px;
+}
+
+/* Fill bar */
+.fill {
+  height: 100%;
+  border-radius: var(--relay-radius-full);
+  transition: width 0.3s ease;
+}
+
+/* Variants */
+.default {
+  background-color: var(--relay-color-brand-primary-500);
+}
+
+.success {
+  background-color: var(--relay-color-success-500);
+}
+
+.warning {
+  background-color: var(--relay-color-warning-500);
+}
+
+.error {
+  background-color: var(--relay-color-error-500);
+}

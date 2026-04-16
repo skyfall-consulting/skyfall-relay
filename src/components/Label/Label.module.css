@@ -1,0 +1,25 @@
+.label {
+  display: block;
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-label-lg);
+  font-weight: var(--relay-font-weight-medium);
+  line-height: var(--relay-line-height-label-lg);
+  color: var(--relay-color-text-primary);
+  margin-bottom: var(--relay-space-1);
+}
+
+.required {
+  color: var(--relay-color-error-500);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,19 @@
+.helperText {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--relay-space-1);
+  margin: var(--relay-space-1) 0 0;
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-sm);
+  line-height: var(--relay-line-height-body-sm);
+  color: var(--relay-color-text-muted);
+}
+
+.error {
+  color: var(--relay-color-error-500);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 3px;
+}

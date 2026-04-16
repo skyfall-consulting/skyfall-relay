@@ -1,0 +1,145 @@
+.typography {
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Variant scale ---------- */
+
+.variant-display-lg {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-display-lg);
+  line-height: var(--relay-line-height-display-lg);
+  font-weight: var(--relay-font-weight-bold);
+  letter-spacing: var(--relay-tracking-tight);
+}
+
+.variant-display-md {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-display-md);
+  line-height: var(--relay-line-height-display-md);
+  font-weight: var(--relay-font-weight-bold);
+  letter-spacing: var(--relay-tracking-tight);
+}
+
+.variant-heading-xl {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-heading-xl);
+  line-height: var(--relay-line-height-heading-xl);
+  font-weight: var(--relay-font-weight-semibold);
+}
+
+.variant-heading-lg {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-heading-lg);
+  line-height: var(--relay-line-height-heading-lg);
+  font-weight: var(--relay-font-weight-semibold);
+}
+
+.variant-heading-md {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-heading-md);
+  line-height: var(--relay-line-height-heading-md);
+  font-weight: var(--relay-font-weight-semibold);
+}
+
+.variant-heading-sm {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-heading-sm);
+  line-height: var(--relay-line-height-heading-sm);
+  font-weight: var(--relay-font-weight-semibold);
+}
+
+.variant-body-lg {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-lg);
+  line-height: var(--relay-line-height-body-lg);
+  font-weight: var(--relay-font-weight-regular);
+}
+
+.variant-body-md {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-md);
+  line-height: var(--relay-line-height-body-md);
+  font-weight: var(--relay-font-weight-regular);
+}
+
+.variant-body-sm {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-sm);
+  line-height: var(--relay-line-height-body-sm);
+  font-weight: var(--relay-font-weight-regular);
+}
+
+.variant-label-lg {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-label-lg);
+  line-height: var(--relay-line-height-label-lg);
+  font-weight: var(--relay-font-weight-medium);
+}
+
+.variant-label-md {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-label-md);
+  line-height: var(--relay-line-height-label-md);
+  font-weight: var(--relay-font-weight-medium);
+}
+
+.variant-caption {
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-caption);
+  line-height: var(--relay-line-height-caption);
+  font-weight: var(--relay-font-weight-regular);
+}
+
+.variant-data {
+  font-family: var(--relay-font-family-mono);
+  font-size: var(--relay-font-size-data);
+  line-height: var(--relay-line-height-data);
+  font-weight: var(--relay-font-weight-medium);
+}
+
+.variant-code {
+  font-family: var(--relay-font-family-mono);
+  font-size: var(--relay-font-size-code);
+  line-height: var(--relay-line-height-code);
+  font-weight: var(--relay-font-weight-regular);
+}
+
+/* ---------- Colors ---------- */
+
+.color-primary { color: var(--relay-color-text-primary); }
+.color-secondary { color: var(--relay-color-text-secondary); }
+.color-muted { color: var(--relay-color-text-muted); }
+.color-inverse { color: var(--relay-color-text-inverse); }
+.color-success { color: var(--relay-color-success-700); }
+.color-warning { color: var(--relay-color-warning-700); }
+.color-error { color: var(--relay-color-error-700); }
+.color-info { color: var(--relay-color-info-700); }
+.color-inherit { color: inherit; }
+
+/* ---------- Weights ---------- */
+
+.weight-regular { font-weight: var(--relay-font-weight-regular); }
+.weight-medium { font-weight: var(--relay-font-weight-medium); }
+.weight-semibold { font-weight: var(--relay-font-weight-semibold); }
+.weight-bold { font-weight: var(--relay-font-weight-bold); }
+
+/* ---------- Alignment ---------- */
+
+.align-left { text-align: left; }
+.align-center { text-align: center; }
+.align-right { text-align: right; }
+
+/* ---------- Truncation ---------- */
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lineClamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

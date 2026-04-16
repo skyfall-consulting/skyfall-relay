@@ -1,0 +1,88 @@
+.picker {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--relay-space-3);
+  font-family: var(--relay-font-family-sans);
+}
+
+.disabled {
+  opacity: var(--relay-opacity-disabled);
+  pointer-events: none;
+}
+
+.label {
+  font-size: var(--relay-font-size-body-sm);
+  font-weight: var(--relay-font-weight-medium);
+  color: var(--relay-color-text-primary);
+}
+
+.preview {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-2);
+  position: relative;
+}
+
+.swatch {
+  border: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: box-shadow var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.sm .swatch { width: 24px; height: 24px; border-radius: var(--relay-radius-sm); }
+.md .swatch { width: 32px; height: 32px; border-radius: var(--relay-radius-md); }
+
+.swatch:hover {
+  box-shadow: var(--relay-shadow-sm);
+}
+
+.swatch:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: 2px;
+}
+
+.hex {
+  font-size: var(--relay-font-size-body-sm);
+  font-family: var(--relay-font-family-mono, monospace);
+  color: var(--relay-color-text-secondary);
+  min-width: 68px;
+}
+
+.nativeInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.swatchGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--relay-space-1);
+}
+
+.swatchOption {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--relay-radius-sm);
+  border: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+  cursor: pointer;
+  transition:
+    transform var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+    box-shadow var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.swatchOption:hover {
+  transform: scale(1.15);
+}
+
+.swatchOption:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: 2px;
+}
+
+.swatchOption.selected {
+  box-shadow: 0 0 0 2px var(--relay-color-surface-default), 0 0 0 4px var(--relay-color-brand-primary-500);
+}

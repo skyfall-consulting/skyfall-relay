@@ -1,0 +1,78 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--relay-border-width-hairline) solid transparent;
+  border-radius: var(--relay-radius-md);
+  background: transparent;
+  color: var(--relay-color-text-secondary);
+  font-family: var(--relay-font-family-sans);
+  font-weight: var(--relay-font-weight-medium);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+/* Sizes */
+.sm .button {
+  min-width: 28px;
+  height: 28px;
+  font-size: var(--relay-font-size-body-sm);
+  padding: 0 var(--relay-space-1);
+}
+
+.md .button {
+  min-width: 36px;
+  height: 36px;
+  font-size: var(--relay-font-size-body-md);
+  padding: 0 var(--relay-space-2);
+}
+
+.button:hover:not(:disabled) {
+  background-color: var(--relay-color-surface-subtle);
+  color: var(--relay-color-text-primary);
+}
+
+.button:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+.button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Active page */
+.active {
+  background-color: var(--relay-color-brand-primary-500);
+  color: white;
+  border-color: var(--relay-color-brand-primary-500);
+}
+
+.active:hover:not(:disabled) {
+  background-color: var(--relay-color-brand-primary-600);
+  color: white;
+}
+
+/* Nav buttons */
+.nav {
+  color: var(--relay-color-text-secondary);
+}
+
+.ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  color: var(--relay-color-text-muted);
+  font-family: var(--relay-font-family-sans);
+  user-select: none;
+}

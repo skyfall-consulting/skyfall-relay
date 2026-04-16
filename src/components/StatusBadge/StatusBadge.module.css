@@ -1,0 +1,69 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+  border-radius: var(--relay-radius-full);
+  font-family: var(--relay-font-family-sans);
+  font-weight: var(--relay-font-weight-medium);
+  white-space: nowrap;
+}
+
+/* Sizes */
+.sm {
+  padding: 1px var(--relay-space-2);
+  font-size: var(--relay-font-size-caption);
+  line-height: var(--relay-line-height-caption);
+}
+
+.md {
+  padding: 2px var(--relay-space-3);
+  font-size: var(--relay-font-size-body-sm);
+  line-height: var(--relay-line-height-body-sm);
+}
+
+/* Status dot */
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--relay-radius-full);
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+/* ----------------------------------------------------------------------------
+   Status colors — semantic vocabulary shared across Skyfall kits
+   ---------------------------------------------------------------------------- */
+
+.neutral {
+  background-color: var(--relay-color-neutral-100);
+  color: var(--relay-color-text-secondary);
+}
+
+.info {
+  background-color: var(--relay-color-info-50);
+  color: var(--relay-color-info-700);
+}
+
+.success,
+.completed {
+  background-color: var(--relay-color-success-50);
+  color: var(--relay-color-success-700);
+}
+
+.warning,
+.in-progress,
+.pending {
+  background-color: var(--relay-color-warning-50);
+  color: var(--relay-color-warning-700);
+}
+
+.error {
+  background-color: var(--relay-color-error-50);
+  color: var(--relay-color-error-700);
+}
+
+.inactive,
+.locked {
+  background-color: var(--relay-color-neutral-100);
+  color: var(--relay-color-text-muted);
+}

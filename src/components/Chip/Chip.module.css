@@ -1,0 +1,155 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+  border-radius: var(--relay-radius-full);
+  font-family: var(--relay-font-family-sans);
+  font-weight: var(--relay-font-weight-medium);
+  white-space: nowrap;
+  vertical-align: middle;
+  transition:
+    background-color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+    box-shadow var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+/* Sizes */
+.sm {
+  height: 24px;
+  padding: 0 var(--relay-space-2);
+  font-size: var(--relay-font-size-caption);
+}
+
+.md {
+  height: 30px;
+  padding: 0 var(--relay-space-3);
+  font-size: var(--relay-font-size-body-sm);
+}
+
+/* ---------- Filled ---------- */
+
+.filled.neutral {
+  background-color: var(--relay-color-neutral-100);
+  color: var(--relay-color-text-primary);
+}
+
+.filled.primary {
+  background-color: var(--relay-color-brand-primary-50);
+  color: var(--relay-color-brand-primary-700);
+}
+
+.filled.success {
+  background-color: var(--relay-color-success-50);
+  color: var(--relay-color-success-700);
+}
+
+.filled.warning {
+  background-color: var(--relay-color-warning-50);
+  color: var(--relay-color-warning-700);
+}
+
+.filled.error {
+  background-color: var(--relay-color-error-50);
+  color: var(--relay-color-error-700);
+}
+
+.filled.info {
+  background-color: var(--relay-color-info-50);
+  color: var(--relay-color-info-700);
+}
+
+/* ---------- Outlined ---------- */
+
+.outlined {
+  background-color: transparent;
+  border: var(--relay-border-width-hairline) var(--relay-border-style-default);
+}
+
+.outlined.neutral {
+  border-color: var(--relay-color-border-default);
+  color: var(--relay-color-text-primary);
+}
+
+.outlined.primary {
+  border-color: var(--relay-color-brand-primary-200);
+  color: var(--relay-color-brand-primary-700);
+}
+
+.outlined.success {
+  border-color: var(--relay-color-success-500);
+  color: var(--relay-color-success-700);
+}
+
+.outlined.warning {
+  border-color: var(--relay-color-warning-500);
+  color: var(--relay-color-warning-700);
+}
+
+.outlined.error {
+  border-color: var(--relay-color-error-500);
+  color: var(--relay-color-error-700);
+}
+
+.outlined.info {
+  border-color: var(--relay-color-info-500);
+  color: var(--relay-color-info-700);
+}
+
+/* ---------- Interactive ---------- */
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  filter: brightness(0.96);
+}
+
+.clickable:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+/* ---------- Disabled ---------- */
+
+.disabled {
+  opacity: var(--relay-opacity-disabled);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ---------- Sub-elements ---------- */
+
+.icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0 calc(-1 * var(--relay-space-1)) 0 0;
+  border: none;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--relay-radius-full);
+  opacity: 0.64;
+  transition: opacity var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.deleteButton:hover {
+  opacity: 1;
+}
+
+.deleteButton:disabled {
+  cursor: not-allowed;
+}

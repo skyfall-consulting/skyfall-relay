@@ -1,0 +1,36 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+  font-family: var(--relay-font-family-sans);
+  background: var(--relay-color-surface-default);
+  border-radius: var(--relay-radius-md);
+  flex-wrap: wrap;
+}
+
+.sm { padding: var(--relay-space-1); }
+.md { padding: var(--relay-space-2); }
+
+.outlined {
+  border: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+}
+
+/* Button sizing within toolbar */
+.sm :global(button) { min-height: 28px; min-width: 28px; }
+.md :global(button) { min-height: 32px; min-width: 32px; }
+
+/* Group */
+.group {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-1);
+}
+
+/* Vertical divider */
+.divider {
+  width: 1px;
+  align-self: stretch;
+  min-height: 20px;
+  background: var(--relay-color-border-default);
+  margin: 0 var(--relay-space-1);
+}

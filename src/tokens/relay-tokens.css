@@ -1,0 +1,421 @@
+/*
+ * Skyfall Relay — Design Tokens
+ *
+ * Relay is the Service Operations / ServiceTech UI kit. The palette is
+ * calm, active, and operational: a confident relay-blue primary, signal-
+ * cyan secondary accent for motion and in-flight state, and a cool
+ * graphite/steel/cloud/mist neutral ramp. Semantic tones stay crisp so
+ * dispatch boards, SLA badges, and exception panels read at a glance.
+ *
+ * Naming convention: --relay-{category}-{role}-{variant}-{scale}
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ============================================
+     BRAND & CORE PALETTE — RELAY BLUE
+     Primary action color for dispatch CTAs, selected lanes, and active
+     workflow affordances.
+     ============================================ */
+  --relay-color-brand-primary-50: #EFF6FF;
+  --relay-color-brand-primary-100: #DBEAFE;
+  --relay-color-brand-primary-200: #BFDBFE;
+  --relay-color-brand-primary-300: #93C5FD;
+  --relay-color-brand-primary-400: #60A5FA;
+  --relay-color-brand-primary-500: #3B82F6;
+  --relay-color-brand-primary-600: #2563EB;
+  --relay-color-brand-primary-700: #1D4ED8;
+  --relay-color-brand-primary-800: #1E40AF;
+  --relay-color-brand-primary-900: #1E3A8A;
+
+  /* ============================================
+     SECONDARY — SIGNAL CYAN
+     Motion, handoffs, in-flight work, live route indicators.
+     Not a CTA color — used for status accents and active chips.
+     ============================================ */
+  --relay-color-brand-secondary-50: #ECFEFF;
+  --relay-color-brand-secondary-100: #CFFAFE;
+  --relay-color-brand-secondary-200: #A5F3FC;
+  --relay-color-brand-secondary-300: #67E8F9;
+  --relay-color-brand-secondary-400: #22D3EE;
+  --relay-color-brand-secondary-500: #06B6D4;
+  --relay-color-brand-secondary-600: #0891B2;
+  --relay-color-brand-secondary-700: #0E7490;
+  --relay-color-brand-secondary-800: #155E75;
+  --relay-color-brand-secondary-900: #164E63;
+
+  /* ============================================
+     SUPPORT ACCENT — EMERALD (success / completed jobs)
+     "mint" and "teal" names kept for API parity with sibling kits.
+     ============================================ */
+  --relay-color-accent-mint-50: #ECFDF5;
+  --relay-color-accent-mint-100: #D1FAE5;
+  --relay-color-accent-mint-200: #A7F3D0;
+  --relay-color-accent-mint-300: #6EE7B7;
+  --relay-color-accent-mint-400: #34D399;
+  --relay-color-accent-mint-500: #10B981;
+  --relay-color-accent-mint-600: #059669;
+  --relay-color-accent-mint-700: #047857;
+
+  --relay-color-accent-teal-50: #ECFEFF;
+  --relay-color-accent-teal-100: #CFFAFE;
+  --relay-color-accent-teal-200: #A5F3FC;
+  --relay-color-accent-teal-300: #67E8F9;
+  --relay-color-accent-teal-400: #22D3EE;
+  --relay-color-accent-teal-500: #06B6D4;
+  --relay-color-accent-teal-600: #0891B2;
+  --relay-color-accent-teal-700: #0E7490;
+
+  /* ============================================
+     ATTENTION — AMBER (SLA risk, pending approval, warnings)
+     ============================================ */
+  --relay-color-accent-amber-50: #FFFBEB;
+  --relay-color-accent-amber-100: #FEF3C7;
+  --relay-color-accent-amber-200: #FDE68A;
+  --relay-color-accent-amber-300: #FCD34D;
+  --relay-color-accent-amber-400: #FBBF24;
+  --relay-color-accent-amber-500: #F59E0B;
+  --relay-color-accent-amber-600: #D97706;
+  --relay-color-accent-amber-700: #B45309;
+
+  /* ============================================
+     NEUTRAL PALETTE — Mist / Cloud / Steel / Graphite
+     Cool slate ramp that reads as enterprise SaaS. Crisp borders,
+     quiet surfaces, strong hierarchy.
+     ============================================ */
+  --relay-color-neutral-0: #FFFFFF;
+  --relay-color-neutral-25: #F8FAFC;   /* mist */
+  --relay-color-neutral-50: #F1F5F9;
+  --relay-color-neutral-100: #E2E8F0;  /* cloud */
+  --relay-color-neutral-200: #CBD5E1;
+  --relay-color-neutral-300: #94A3B8;
+  --relay-color-neutral-400: #64748B;  /* steel */
+  --relay-color-neutral-500: #475569;
+  --relay-color-neutral-600: #334155;  /* graphite mid */
+  --relay-color-neutral-700: #1E293B;
+  --relay-color-neutral-800: #0F172A;  /* graphite ink */
+  --relay-color-neutral-900: #020617;
+
+  /* ============================================
+     SEMANTIC PALETTE
+     ============================================ */
+  --relay-color-success-50: #ECFDF5;
+  --relay-color-success-500: #10B981;
+  --relay-color-success-700: #047857;
+
+  --relay-color-warning-50: #FFFBEB;
+  --relay-color-warning-500: #F59E0B;
+  --relay-color-warning-700: #B45309;
+
+  --relay-color-error-50: #FEF2F2;
+  --relay-color-error-500: #EF4444;
+  --relay-color-error-700: #B91C1C;
+
+  --relay-color-info-50: #EFF6FF;
+  --relay-color-info-500: #3B82F6;
+  --relay-color-info-700: #1D4ED8;
+
+  /* Status aliases */
+  --relay-color-status-success: #10B981;
+  --relay-color-status-warning: #F59E0B;
+  --relay-color-status-danger: #EF4444;
+  --relay-color-status-info: #3B82F6;
+  --relay-color-status-active: #06B6D4;
+
+  /* ============================================
+     TEXT & SURFACE ALIASES
+     ============================================ */
+  --relay-color-text-primary: #0F172A;
+  --relay-color-text-secondary: #334155;
+  --relay-color-text-muted: #64748B;
+  --relay-color-text-inverse: #F8FAFC;
+  --relay-color-text-brand: #2563EB;
+
+  --relay-color-surface-canvas: #F8FAFC;
+  --relay-color-surface-default: #FFFFFF;
+  --relay-color-surface-subtle: #F1F5F9;
+  --relay-color-surface-raised: #FFFFFF;
+  --relay-color-surface-overlay: #FFFFFF;
+  --relay-color-surface-sunken: #E2E8F0;
+  --relay-color-surface-hover: #F1F5F9;
+  --relay-color-surface-active: #E2E8F0;
+  --relay-color-surface-selected: #EFF6FF;
+  --relay-color-surface-selected-hover: #DBEAFE;
+  --relay-color-surface-spotlight: #ECFEFF;
+
+  --relay-color-border-default: #E2E8F0;
+  --relay-color-border-strong: #CBD5E1;
+  --relay-color-border-subtle: rgba(15, 23, 42, 0.06);
+  --relay-color-border-inverse: #0F172A;
+  --relay-color-border-brand: #2563EB;
+  --relay-color-border-success: #10B981;
+  --relay-color-border-warning: #F59E0B;
+  --relay-color-border-error: #EF4444;
+
+  /* Accent alias — used across components for focus rings, progress
+     fills, and small highlights. */
+  --relay-color-accent: #2563EB;
+  --relay-color-accent-soft: #DBEAFE;
+
+  /* Operational-specific aliases */
+  --relay-color-sla-on-track: #10B981;
+  --relay-color-sla-at-risk: #F59E0B;
+  --relay-color-sla-breached: #EF4444;
+  --relay-color-in-flight: #06B6D4;
+  --relay-color-surface-muted: #CBD5E1;
+
+  --relay-color-focus-ring: #3B82F6;
+  --relay-color-overlay-scrim: rgba(15, 23, 42, 0.56);
+
+  --relay-color-glow-soft: rgba(37, 99, 235, 0.10);
+  --relay-color-glow-medium: rgba(37, 99, 235, 0.20);
+
+  /* ============================================
+     TYPOGRAPHY
+     Inter for everything (single-family discipline for dashboards);
+     JetBrains Mono for order IDs, timestamps, and numeric columns.
+     ============================================ */
+  --relay-font-family-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --relay-font-family-display: "Inter", system-ui, sans-serif;
+  --relay-font-family-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+
+  --relay-font-weight-regular: 400;
+  --relay-font-weight-medium: 500;
+  --relay-font-weight-semibold: 600;
+  --relay-font-weight-bold: 700;
+
+  /* Type scale — sizes */
+  --relay-font-size-display-lg: 44px;
+  --relay-font-size-display-md: 32px;
+  --relay-font-size-heading-xl: 26px;
+  --relay-font-size-heading-lg: 22px;
+  --relay-font-size-heading-md: 18px;
+  --relay-font-size-heading-sm: 16px;
+  --relay-font-size-body-lg: 15px;
+  --relay-font-size-body-md: 14px;
+  --relay-font-size-body-sm: 13px;
+  --relay-font-size-label-lg: 13px;
+  --relay-font-size-label-md: 12px;
+  --relay-font-size-caption: 11px;
+  --relay-font-size-data: 13px;
+  --relay-font-size-code: 12px;
+
+  /* Type scale — line heights (tighter, scan-friendly) */
+  --relay-line-height-display-lg: 52px;
+  --relay-line-height-display-md: 40px;
+  --relay-line-height-heading-xl: 32px;
+  --relay-line-height-heading-lg: 28px;
+  --relay-line-height-heading-md: 24px;
+  --relay-line-height-heading-sm: 22px;
+  --relay-line-height-body-lg: 22px;
+  --relay-line-height-body-md: 20px;
+  --relay-line-height-body-sm: 18px;
+  --relay-line-height-label-lg: 18px;
+  --relay-line-height-label-md: 16px;
+  --relay-line-height-caption: 14px;
+  --relay-line-height-data: 18px;
+  --relay-line-height-code: 18px;
+
+  --relay-tracking-tight: -0.01em;
+  --relay-tracking-normal: 0em;
+  --relay-tracking-wide: 0.04em;
+
+  /* ============================================
+     SPACING
+     ============================================ */
+  --relay-space-0: 0;
+  --relay-space-1: 4px;
+  --relay-space-2: 8px;
+  --relay-space-3: 12px;
+  --relay-space-4: 16px;
+  --relay-space-5: 20px;
+  --relay-space-6: 24px;
+  --relay-space-8: 32px;
+  --relay-space-10: 40px;
+  --relay-space-12: 48px;
+  --relay-space-16: 64px;
+  --relay-space-20: 80px;
+
+  /* ============================================
+     SIZING
+     ============================================ */
+  --relay-size-control-sm: 28px;
+  --relay-size-control-md: 36px;
+  --relay-size-control-lg: 44px;
+
+  --relay-size-icon-xs: 12px;
+  --relay-size-icon-sm: 16px;
+  --relay-size-icon-md: 20px;
+  --relay-size-icon-lg: 24px;
+
+  --relay-size-touch-min: 44px;
+
+  --relay-size-sidebar-default: 264px;
+  --relay-size-modal-sm: 400px;
+  --relay-size-modal-md: 560px;
+  --relay-size-modal-lg: 720px;
+  --relay-size-modal-xl: 880px;
+
+  /* ============================================
+     RADIUS
+     Crisp enterprise corners — small on controls, medium on cards.
+     ============================================ */
+  --relay-radius-none: 0;
+  --relay-radius-sm: 4px;
+  --relay-radius-md: 6px;
+  --relay-radius-lg: 10px;
+  --relay-radius-xl: 14px;
+  --relay-radius-full: 9999px;
+
+  /* ============================================
+     BORDERS
+     ============================================ */
+  --relay-border-width-none: 0;
+  --relay-border-width-hairline: 1px;
+  --relay-border-width-medium: 2px;
+  --relay-border-width-strong: 3px;
+  --relay-border-style-default: solid;
+
+  /* ============================================
+     SHADOWS & ELEVATION
+     Shadow RGBA uses graphite so elevation stays cool.
+     ============================================ */
+  --relay-shadow-none: none;
+  --relay-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --relay-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.05);
+  --relay-shadow-md: 0 2px 4px rgba(15, 23, 42, 0.06), 0 8px 20px rgba(15, 23, 42, 0.08);
+  --relay-shadow-lg: 0 4px 8px rgba(15, 23, 42, 0.06), 0 18px 40px rgba(15, 23, 42, 0.12);
+  --relay-shadow-xl: 0 8px 16px rgba(15, 23, 42, 0.08), 0 28px 60px rgba(15, 23, 42, 0.18);
+  --relay-shadow-glow: 0 0 0 1px rgba(59, 130, 246, 0.20), 0 8px 24px rgba(37, 99, 235, 0.18);
+  --relay-shadow-focus: 0 0 0 3px rgba(59, 130, 246, 0.32);
+  --relay-shadow-focus-error: 0 0 0 3px rgba(239, 68, 68, 0.26);
+  --relay-shadow-focus-success: 0 0 0 3px rgba(16, 185, 129, 0.24);
+  --relay-shadow-inset-xs: inset 0 1px 2px rgba(15, 23, 42, 0.06);
+  --relay-shadow-inset-sm: inset 0 2px 4px rgba(15, 23, 42, 0.08);
+
+  /* ============================================
+     MOTION
+     Quicker than Bazaar — operational UIs feel more responsive.
+     ============================================ */
+  --relay-motion-duration-fast: 100ms;
+  --relay-motion-duration-base: 160ms;
+  --relay-motion-duration-slow: 220ms;
+  --relay-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --relay-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --relay-motion-easing-exit: cubic-bezier(0.4, 0, 1, 1);
+
+  /* ============================================
+     OPACITY
+     ============================================ */
+  --relay-opacity-disabled: 0.48;
+  --relay-opacity-subtle: 0.72;
+  --relay-opacity-overlay: 0.48;
+  --relay-opacity-scrim-strong: 0.64;
+
+  /* ============================================
+     Z-INDEX
+     ============================================ */
+  --relay-z-base: 0;
+  --relay-z-dropdown: 1000;
+  --relay-z-sticky: 1100;
+  --relay-z-banner: 1200;
+  --relay-z-overlay: 1300;
+  --relay-z-modal: 1400;
+  --relay-z-toast: 1500;
+  --relay-z-tooltip: 1600;
+
+  /* ============================================
+     GRID & LAYOUT
+     ============================================ */
+  --relay-layout-container-max: 1440px;
+  --relay-layout-container-reading: 720px;
+  --relay-layout-grid-columns: 12;
+  --relay-layout-grid-gutter: 24px;
+  --relay-layout-grid-margin-desktop: 32px;
+  --relay-layout-grid-margin-tablet: 24px;
+  --relay-layout-grid-margin-mobile: 16px;
+
+  /* ============================================
+     FOCUS & INTERACTION
+     ============================================ */
+  --relay-focus-ring-width: 2px;
+  --relay-focus-ring-color: rgba(59, 130, 246, 0.36);
+  --relay-focus-ring-offset: 2px;
+  --relay-focus-outline-color: #3B82F6;
+
+  /* ============================================
+     ICONOGRAPHY
+     ============================================ */
+  --relay-icon-stroke-default: 1.75;
+  --relay-icon-size-default: 18px;
+
+  /* ============================================
+     INTERACTIVE STATES
+     ============================================ */
+  --relay-state-hover-overlay: rgba(15, 23, 42, 0.04);
+  --relay-state-active-overlay: rgba(15, 23, 42, 0.08);
+  --relay-state-selected-bg: #EFF6FF;
+  --relay-state-selected-border: #93C5FD;
+  --relay-state-drag-bg: #DBEAFE;
+
+  /* ============================================
+     DATA VISUALIZATION
+     Operational chart palette — blue-led, with cyan, emerald, amber.
+     ============================================ */
+  --relay-data-vis-1: #2563EB;
+  --relay-data-vis-2: #06B6D4;
+  --relay-data-vis-3: #10B981;
+  --relay-data-vis-4: #F59E0B;
+  --relay-data-vis-5: #64748B;
+  --relay-data-vis-gridline: #E2E8F0;
+  --relay-data-vis-axis: #64748B;
+
+  /* ============================================
+     PROGRESS & ACHIEVEMENT
+     ============================================ */
+  --relay-progress-track: #E2E8F0;
+  --relay-progress-fill-default: #2563EB;
+  --relay-progress-fill-success: #10B981;
+  --relay-progress-fill-reward: #06B6D4;
+  --relay-progress-fill-gradient: linear-gradient(90deg, #2563EB 0%, #06B6D4 100%);
+  --relay-achievement-glow: 0 0 0 4px rgba(37, 99, 235, 0.18);
+  --relay-milestone-marker: #06B6D4;
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --relay-motion-duration-fast: 0ms;
+    --relay-motion-duration-base: 0ms;
+    --relay-motion-duration-slow: 0ms;
+  }
+}
+
+/* ============================================
+   GLOBAL RESET & BASE STYLES
+   ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--relay-font-family-sans);
+  font-size: var(--relay-font-size-body-md);
+  line-height: var(--relay-line-height-body-md);
+  color: var(--relay-color-text-primary);
+  background-color: var(--relay-color-surface-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}

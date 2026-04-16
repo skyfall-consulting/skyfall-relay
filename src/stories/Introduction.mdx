@@ -1,0 +1,92 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Overview/Introduction" />
+
+# Skyfall Relay
+
+**Coordinate service in motion.**
+
+Relay is the Service Operations / ServiceTech UI kit in the Skyfall family of design systems. It's a curated set of React components purpose-built for service-led businesses — request intake, dispatch, scheduling, handoffs, SLAs, customer context, and field execution.
+
+Where Aegis (healthcare) is calm and clinical, Bazaar (commerce) is warm and editorial, and Ledger (fintech) is sharp and exact, Relay is **calm, active, and operational** — enterprise-grade logic that stays scannable under load.
+
+## What Relay is for
+
+Relay accelerates product design and front-end engineering for service operations surfaces, including:
+
+- **Signals** — service request intake, SLA risk, exception alerts, priority cues
+- **Queues** — work-order lists, unassigned inbox, triage boards, filterable backlogs
+- **Lanes** — dispatch board, technician timelines, route sequencing, capacity at a glance
+- **Handoffs** — shift changes, tier escalation, cross-team reassignment with context
+- **Service Records** — job detail, customer context, asset history, attachments, notes
+- **Communications** — customer messages, templated updates, ETA notifications
+- **Command Panels** — supervisor dashboards, exception triage, live SLA counters
+- **Field Actions** — mobile job cards, check-in/out, parts, photo capture, signature
+- **Routes** — map-backed stop lists, drive-time windows, re-route actions
+
+## Who Relay is for
+
+Relay is built for product engineers, designers, and teams shipping service-operations consoles that need to feel **operational, state-obvious, and production-ready** — cleaner than Salesforce, calmer than a legacy ticketing tool, confident under load.
+
+## Design philosophy
+
+Relay is organized around three ideas:
+
+### Calm, active, operational
+Surfaces that stay legible when the queue is full. Quiet canvas, strong hierarchy, crisp borders — no visual noise between you and the next decision.
+
+### State-obvious
+Every card, row, and badge declares its own state. SLA risk, ownership, priority, and stage are never more than a glance away.
+
+### Field-ready
+Mobile surfaces are built for the job site: one-handed use, gloved-thumb targets, offline tolerance, and photo/signature flows that don't require context-switching.
+
+## System structure
+
+Relay is organized into two layers — a **shared foundation** (consistent across the Skyfall family) and a specialized **service-ops** layer (Relay-specific patterns).
+
+### Primitives — shared foundation
+
+The reusable building blocks used across all Skyfall UI kits:
+
+- **Foundations** — design tokens, theme, icons, typography
+- **Inputs** — Button, TextField, Select, Checkbox, Radio, Switch, DatePicker, etc.
+- **Data Display** — Table, DataGrid, List, DescriptionList, Avatar, Badge, Rating
+- **Feedback** — Alert, Toast, Banner, Progress, Spinner, Skeleton
+- **Surfaces** — Card, Paper, Modal, Drawer, Popover
+- **Navigation** — Tabs, Stepper, Breadcrumbs, Pagination, SideNav, AppBar
+- **Layout** — Stack, Grid, Container, Divider
+- **Utils** — Portal, VisuallyHidden
+
+### Relay — service-operations specialization
+
+The service-ops layer:
+
+- **Signals** — ServiceRequestCard, SLARiskBadge, priority and severity cues
+- **Queues** — WorkOrderRow, backlog filters, assignment chips
+- **Lanes** — DispatchBoard, AppointmentTile, capacity meters
+- **Handoffs** — HandoffModal, escalation flows
+- **Service Records** — JobDetailPanel, CustomerContextDrawer
+- **Command Panels** — ExceptionDashboardPanel
+- **Field Actions** — MobileJobCard
+- **Routes** — stop lists and route summaries (on the roadmap)
+
+## Storybook organization
+
+| Section | Contents |
+|---|---|
+| **Overview** | Introduction, Installation |
+| **Foundations** | Tokens, Theme, Icons, Typography |
+| **Primitives** | Inputs, Data Display, Feedback, Surfaces, Navigation, Layout, Utils |
+| **Signals** | Service request cards, SLA risk badges |
+| **Queues** | Work order rows and list patterns |
+| **Lanes** | Dispatch board, appointment tiles |
+| **Handoffs** | Handoff modal and escalation flows |
+| **Service Records** | Job detail, customer context |
+| **Communications** | Customer message panels |
+| **Command Panels** | Exception dashboards |
+| **Field Actions** | Mobile job cards |
+| **Routes** | Route summary surfaces |
+| **Charts** | Operational KPI and trend widgets |
+
+Browse the sidebar to explore components, view live examples, and review API documentation.

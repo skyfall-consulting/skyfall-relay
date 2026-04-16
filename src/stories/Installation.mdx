@@ -1,0 +1,116 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Overview/Installation" />
+
+# Installation
+
+## Install the package
+
+```bash
+npm install @skyfall_ai/relay
+```
+
+```bash
+pnpm add @skyfall_ai/relay
+```
+
+Relay requires React 18+ and Recharts 2.10+ as peer dependencies:
+
+```bash
+npm install react react-dom recharts
+```
+
+## Import styles
+
+Relay ships a single CSS bundle that includes all component styles and design tokens. Import it once at your application root:
+
+```tsx
+// app/layout.tsx or main.tsx
+import '@skyfall_ai/relay/styles.css';
+```
+
+This provides all Relay CSS custom properties (`--relay-*` tokens) and component styles. No additional theme provider or CSS setup is required.
+
+## Use primitives
+
+```tsx
+import { Button, TextField, Card, Typography } from '@skyfall_ai/relay';
+
+function NewTicketForm() {
+  return (
+    <Card>
+      <Typography variant="heading-sm">New service request</Typography>
+      <TextField label="Subject" placeholder="What's wrong?" />
+      <Button>Open ticket</Button>
+    </Card>
+  );
+}
+```
+
+## Relay service-ops components
+
+Relay's specialized components compose from the core primitives and ship from the same package. They are designed for service-ops surfaces — intake, dispatch, scheduling, handoffs, field execution.
+
+```tsx
+import {
+  ServiceRequestCard,
+  WorkOrderRow,
+  DispatchBoard,
+  AppointmentTile,
+  CustomerContextDrawer,
+  JobDetailPanel,
+  SLARiskBadge,
+  HandoffModal,
+  ExceptionDashboardPanel,
+  MobileJobCard,
+} from '@skyfall_ai/relay';
+```
+
+A typical dispatch view composition:
+
+```tsx
+<DispatchBoard
+  technicians={technicians}
+  appointments={appointments}
+  onReassign={handleReassign}
+/>
+```
+
+An SLA-risk badge on any row:
+
+```tsx
+<SLARiskBadge status="at-risk" dueIn="42m" />
+```
+
+## Charts
+
+The chart system is built on Recharts. Import chart components alongside primitives:
+
+```tsx
+import { LineChart, BarChart, KpiStatCard } from '@skyfall_ai/relay';
+```
+
+Recharts must be installed as a peer dependency.
+
+## Design tokens
+
+Relay uses CSS custom properties for all visual decisions — colors, spacing, typography, motion, and elevation. Tokens are available globally once the CSS bundle is imported:
+
+```css
+.custom-element {
+  color: var(--relay-color-text-primary);
+  font-family: var(--relay-font-family-sans);
+  padding: var(--relay-space-4);
+  border-radius: var(--relay-radius-md);
+}
+```
+
+Browse the **Foundations / Tokens** page in this Storybook for the full token reference.
+
+## Next steps
+
+- Browse **Primitives** in the sidebar to explore the shared foundation
+- Check **Signals**, **Queues**, and **Lanes** for intake, backlog, and dispatch patterns
+- Check **Handoffs** and **Service Records** for escalation and job detail flows
+- Check **Field Actions** for mobile technician surfaces
+- Review **Foundations** for design tokens, typography, and icons

@@ -1,0 +1,114 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: var(--relay-font-family-sans);
+}
+
+.divided .item + .item {
+  border-top: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+}
+
+/* Padding variants */
+.pad-none .interactive,
+.pad-none .static {
+  padding: 0;
+}
+
+.pad-sm .interactive,
+.pad-sm .static {
+  padding: var(--relay-space-2) var(--relay-space-3);
+}
+
+.pad-md .interactive,
+.pad-md .static {
+  padding: var(--relay-space-3) var(--relay-space-4);
+}
+
+/* Item wrapper */
+.item {
+  margin: 0;
+}
+
+/* Shared layout for interactive and static items */
+.interactive,
+.static {
+  display: flex;
+  align-items: center;
+  gap: var(--relay-space-3);
+  width: 100%;
+  text-align: left;
+}
+
+.interactive {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  color: inherit;
+  border-radius: var(--relay-radius-sm);
+  transition:
+    background-color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard),
+    color var(--relay-motion-duration-fast) var(--relay-motion-easing-standard);
+}
+
+.interactive:hover:not(:disabled) {
+  background-color: var(--relay-color-surface-hover);
+}
+
+.interactive:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: calc(-1 * var(--relay-border-width-medium));
+  box-shadow: var(--relay-shadow-focus);
+  z-index: 1;
+  position: relative;
+}
+
+.selected {
+  background-color: var(--relay-color-brand-primary-50);
+  color: var(--relay-color-brand-primary-700);
+}
+
+.selected:hover:not(:disabled) {
+  background-color: var(--relay-color-brand-primary-100);
+}
+
+.disabled {
+  opacity: var(--relay-opacity-disabled);
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.prefix {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  color: var(--relay-color-text-muted);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--relay-space-0-5);
+}
+
+.primary {
+  font-size: var(--relay-font-size-body-md);
+  line-height: var(--relay-line-height-body-md);
+  color: var(--relay-color-text-primary);
+}
+
+.description {
+  font-size: var(--relay-font-size-body-sm);
+  line-height: var(--relay-line-height-body-sm);
+  color: var(--relay-color-text-muted);
+}
+
+.suffix {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}

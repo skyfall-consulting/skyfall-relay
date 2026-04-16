@@ -1,0 +1,14 @@
+.divider {
+  border: none;
+  border-top: var(--relay-border-width-hairline) var(--relay-border-style-default) var(--relay-color-border-default);
+  width: 100%;
+}
+
+.light {
+  border-top-color: var(--relay-color-border-subtle);
+}
+
+.none { margin: 0; }
+.sm { margin: var(--relay-space-2) 0; }
+.md { margin: var(--relay-space-4) 0; }
+.lg { margin: var(--relay-space-8) 0; }

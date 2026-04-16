@@ -1,0 +1,112 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--relay-border-width-hairline) solid transparent;
+  border-radius: var(--relay-radius-md);
+  cursor: pointer;
+  transition:
+    background-color var(--relay-motion-duration-base) var(--relay-motion-easing-standard),
+    border-color var(--relay-motion-duration-base) var(--relay-motion-easing-standard),
+    box-shadow var(--relay-motion-duration-base) var(--relay-motion-easing-standard),
+    color var(--relay-motion-duration-base) var(--relay-motion-easing-standard);
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.iconButton:focus-visible {
+  outline: var(--relay-border-width-medium) solid var(--relay-focus-outline-color);
+  outline-offset: var(--relay-focus-ring-offset);
+  box-shadow: var(--relay-shadow-focus);
+}
+
+.iconButton:disabled {
+  cursor: not-allowed;
+  opacity: var(--relay-opacity-disabled);
+}
+
+.sm {
+  width: var(--relay-size-control-sm);
+  height: var(--relay-size-control-sm);
+}
+
+.md {
+  width: var(--relay-size-control-md);
+  height: var(--relay-size-control-md);
+}
+
+.lg {
+  width: var(--relay-size-control-lg);
+  height: var(--relay-size-control-lg);
+}
+
+.primary {
+  background: linear-gradient(
+    180deg,
+    var(--relay-color-brand-primary-500) 0%,
+    var(--relay-color-brand-primary-600) 100%
+  );
+  color: var(--relay-color-text-inverse);
+  box-shadow: var(--relay-shadow-xs);
+}
+
+.primary:hover:not(:disabled) {
+  background: linear-gradient(
+    180deg,
+    var(--relay-color-brand-primary-600) 0%,
+    var(--relay-color-brand-primary-700) 100%
+  );
+  box-shadow: var(--relay-shadow-sm);
+}
+
+.primary:active:not(:disabled) {
+  background: var(--relay-color-brand-primary-700);
+  box-shadow: var(--relay-shadow-inset-xs);
+}
+
+.secondary {
+  background-color: var(--relay-color-surface-default);
+  color: var(--relay-color-text-primary);
+  border-color: var(--relay-color-border-default);
+  box-shadow: var(--relay-shadow-xs);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--relay-color-surface-hover);
+  border-color: var(--relay-color-border-strong);
+  box-shadow: var(--relay-shadow-sm);
+}
+
+.secondary:active:not(:disabled) {
+  background-color: var(--relay-color-surface-active);
+  box-shadow: var(--relay-shadow-inset-xs);
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--relay-color-text-secondary);
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--relay-color-surface-hover);
+  color: var(--relay-color-text-primary);
+}
+
+.ghost:active:not(:disabled) {
+  background-color: var(--relay-color-surface-active);
+}
+
+.danger {
+  background-color: transparent;
+  color: var(--relay-color-error-500);
+}
+
+.danger:hover:not(:disabled) {
+  background-color: var(--relay-color-error-50);
+  color: var(--relay-color-error-700);
+}
+
+.danger:active:not(:disabled) {
+  background-color: var(--relay-color-error-50);
+  box-shadow: var(--relay-shadow-inset-xs);
+}
